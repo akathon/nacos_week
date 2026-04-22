@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    box-sizing: content-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+header{
+  
+    width: 100%;
+    display: flex;
+    background: #1ea8cc;
+    justify-content:space-around;
+    align-items: center;
+    padding: 10px;
+}
+.logo{
+    width: 70px;
+    height: 70px;
+    margin-right: 10px;
+    border: 1.5px solid #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+div p{
+    font-size: 20px;
+    color:  #10559f;
+}
+
+h2{
+    font-size: 50px;
+}
+.logo img{
+    width:65px;
+}
+.menu ul{
+    display: flex;
+}
+.menu ul li{
+    margin: 6px;
+    list-style: none;
+}
+.menu ul li a{
+    display: flex;
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+    background: #fff;
+    border-radius: 6px;
+    width: 90px;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu ul li a:hover{
+    background: #10559f;
+    color: #fff;
+}
+.text{
+    text-align: center;
+}
+div h2{
+    color: #fff;
+}
+
+
+
+.clock{
+    display: flex;
+}
+
+.clock .clock-text{
+    margin: 5px;
+    background: #1c8aff;
+}
+.clock span{
+    display: flex;
+    height: 80px;
+    width: 100px;
+    font-size: 50px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.clock .spanText{
+    font-size: 20px;
+    background: #10559f;
+    height: 30px;
+}
+main{
+   display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.clock-text{
+    position: relative;
+}
